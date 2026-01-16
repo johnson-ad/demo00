@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dieu-Beni JINANONN | Portfolio Full Stack</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root { scroll-behavior: smooth; }
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            background: #030712; 
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+        .glass-header {
+            background: rgba(3, 7, 18, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: #3b82f6;
+            background: rgba(59, 130, 246, 0.05);
+            transform: translateY(-8px);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .blob {
+            position: absolute;
+            width: 400px; height: 400px;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.15) 0%, transparent 70%);
+            filter: blur(60px);
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="blob top-0 right-0"></div>
+    <div class="blob bottom-0 left-0"></div>
+
+    <nav class="fixed w-full z-50 glass-header py-4 px-6">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#home" class="text-xl font-extrabold tracking-tighter">DB<span class="text-blue-500">.</span>J</a>
+            <div class="hidden md:flex items-center space-x-10 text-xs font-bold tracking-widest text-gray-400">
+                <a href="#about" class="hover:text-white transition">À PROPOS</a>
+                <a href="#skills" class="hover:text-white transition">SKILLS</a>
+                <a href="#projects" class="hover:text-white transition">PROJETS</a>
+                <a href="#contact" class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700 transition">CONTACT</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="min-h-screen flex items-center justify-center px-6">
+        <div class="text-center" data-aos="zoom-in" data-aos-duration="1000">
+            <span class="text-blue-500 font-bold tracking-[0.4em] text-xs mb-4 block">DÉVELOPPEUR FULL STACK</span>
+            <h1 class="text-6xl md:text-9xl font-black mb-8 tracking-tighter leading-none">
+                Dieu-Beni <br> <span class="text-gradient">Jinanonn</span>
+            </h1>
+            <p class="text-gray-400 max-w-2xl mx-auto text-lg md:text-xl mb-12">
+                Basé à Dakar. Je construis des solutions numériques robustes et élégantes, du mobile au web complexe.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-6">
+                <a href="#projects" class="px-10 py-4 bg-white text-black font-bold rounded-2xl hover:scale-105 transition">Voir mes travaux</a>
+                <a href="#about" class="px-10 py-4 glass-card font-bold rounded-2xl hover:bg-white/5 transition">Me découvrir</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-32 px-6 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-20 items-center">
+            <div data-aos="fade-right">
+                <h2 class="text-4xl font-bold mb-8">Ma <span class="text-blue-500">Vision</span></h2>
+                <p class="text-gray-400 leading-relaxed mb-6 text-lg">
+                    Titulaire d'une licence en Informatique de Gestion, je combine rigueur technique et compréhension des besoins métiers. 
+                </p>
+                <p class="text-gray-400 leading-relaxed mb-10 text-lg">
+                    Je ne me contente pas de coder ; je conçois des expériences. Chaque projet est une opportunité d'apporter une valeur réelle à l'utilisateur final.
+                </p>
+                <div class="flex gap-10">
+                    <div><p class="text-2xl font-bold">Dakar</p><p class="text-gray-500 text-xs uppercase font-bold tracking-widest">Localisation</p></div>
+                    <div><p class="text-2xl font-bold">Freelance</p><p class="text-gray-500 text-xs uppercase font-bold tracking-widest">Disponibilité</p></div>
+                </div>
+            </div>
+            <div class="relative group" data-aos="fade-left">
+                <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-purple-600 rounded-3xl blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+                <div class="relative glass-card rounded-3xl p-2">
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=80" class="rounded-2xl grayscale hover:grayscale-0 transition duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-32 bg-black/30">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-20 text-center" data-aos="fade-up">Mon <span class="text-gradient">Arsenal</span></h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="glass-card p-10 rounded-3xl" data-aos="fade-up">
+                    <h3 class="text-blue-500 font-bold text-xs tracking-widest uppercase mb-6">Frontend</h3>
+                    <div class="flex flex-wrap gap-2 text-sm font-semibold">
+                        <span class="bg-white/5 px-4 py-2 rounded-full border border-white/10">React.js</span>
+                        <span class="bg-white/5 px-4 py-2 rounded-full border border-white/10">Angular</span>
+                        <span class="bg-white/5 px-4 py-2 rounded-full border border-white/10">TypeScript</span>
+                        <span class="bg-white/5 px-4 py-2 rounded-full border border-white/10">Tailwind</span>
+                    </div>
+                </div>
+                <div class="glass-card p-10 rounded-3xl" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-purple-500 font-bold text-xs tracking-widest uppercase mb-6">Backend</h3>
+                    <div class="flex flex-wrap gap-2 text-sm font-semibold">
+                        <span class="bg-white/5 px-4 py-2 rounded-full border border-white/10">Laravel</span>
+                        <span class="bg-white/5 px-4 py-2 rounded-full border border-white/10">Spring Boot</span>
+                        <span class="bg-white/5 px-4 py-2 rounded-full border border-white/10">Node.js</span>
+                        <span class="bg-white/5 px-4 py-2 rounded-full border border-white/10">MySQL</span>
+                    </div>
+                </div>
+                <div class="glass-card p-10 rounded-3xl" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-green-500 font-bold text-xs tracking-widest uppercase mb-6">Mobile & Desktop</h3>
+                    <div class="flex flex-wrap gap-2 text-sm font-semibold">
+                        <span class="bg-white/5 px-4 py-2 rounded-full border border-white/10">Flutter</span>
+                        <span class="bg-white/5 px-4 py-2 rounded-full border border-white/10">React Native</span>
+                        <span class="bg-white/5 px-4 py-2 rounded-full border border-white/10">JavaFX</span>
+                        <span class="bg-white/5 px-4 py-2 rounded-full border border-white/10">Git</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-32 px-6 max-w-7xl mx-auto">
+        <h2 class="text-4xl font-bold mb-20" data-aos="fade-right">Projets <span class="text-gradient">Majeurs</span></h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            
+            <div class="group" data-aos="fade-up">
+                <div class="relative overflow-hidden rounded-[2.5rem] glass-card mb-8 aspect-video">
+                    <img src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?auto=format&fit=crop&w=1000&q=80" class="w-full h-full object-cover opacity-40 group-hover:scale-105 group-hover:opacity-100 transition duration-700">
+                    <div class="absolute bottom-6 left-6 flex gap-2">
+                        <span class="px-4 py-1 glass-card rounded-full text-[10px] font-bold">LARAVEL + REACT</span>
+                    </div>
+                </div>
+                <h3 class="text-3xl font-bold mb-4">Gestion Équipement Universitaire</h3>
+                <p class="text-gray-400 mb-6 leading-relaxed">Solution complète de logistique : suivi des équipements, transferts inter-campus et système de réclamations.</p>
+                <a href="#" class="inline-block text-blue-500 font-bold hover:translate-x-2 transition-transform tracking-widest text-xs">VOIR LE PROJET →</a>
+            </div>
+
+            <div class="group" data-aos="fade-up" data-aos-delay="200">
+                <div class="relative overflow-hidden rounded-[2.5rem] glass-card mb-8 aspect-video">
+                    <img src="https://images.unsplash.com/photo-1561484930-998b6a7b22e8?auto=format&fit=crop&w=1000&q=80" class="w-full h-full object-cover opacity-40 group-hover:scale-105 group-hover:opacity-100 transition duration-700">
+                    <div class="absolute bottom-6 left-6 flex gap-2">
+                        <span class="px-4 py-1 glass-card rounded-full text-[10px] font-bold">FLUTTER + DART</span>
+                    </div>
+                </div>
+                <h3 class="text-3xl font-bold mb-4">Météo App Native</h3>
+                <p class="text-gray-400 mb-6 leading-relaxed">Application mobile avec animations en temps réel pour 5 métropoles mondiales. Focus sur l'UX et la fluidité.</p>
+                <a href="#" class="inline-block text-blue-500 font-bold hover:translate-x-2 transition-transform tracking-widest text-xs">VOIR LE PROJET →</a>
+            </div>
+
+            <div class="group md:col-span-2 lg:max-w-3xl lg:mx-auto" data-aos="fade-up">
+                <div class="relative overflow-hidden rounded-[2.5rem] glass-card mb-8 aspect-[21/9]">
+                    <img src="https://images.unsplash.com/photo-1531746790731-6c087fecd05a?auto=format&fit=crop&w=1000&q=80" class="w-full h-full object-cover opacity-40 group-hover:scale-105 group-hover:opacity-100 transition duration-700">
+                    <div class="absolute bottom-6 left-6 flex gap-2">
+                        <span class="px-4 py-1 glass-card rounded-full text-[10px] font-bold">JS + GEMINI API</span>
+                    </div>
+                </div>
+                <h3 class="text-3xl font-bold mb-4 text-center">Chatbot IA Intelligent</h3>
+                <p class="text-gray-400 mb-6 leading-relaxed text-center max-w-2xl mx-auto">Interface conversationnelle avancée capable d'analyser des requêtes textuelles et visuelles via l'IA de Google.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-32 px-6">
+        <div class="max-w-4xl mx-auto glass-card rounded-[3rem] p-12 md:p-24 text-center" data-aos="zoom-in">
+            <h2 class="text-4xl md:text-6xl font-black mb-10">Un projet en <span class="text-gradient">tête ?</span></h2>
+            <div class="flex flex-col items-center space-y-4">
+                <a href="mailto:jinanonn43@gmail.com" class="text-2xl md:text-4xl font-light hover:text-blue-500 transition break-all">jinanonn43@gmail.com</a>
+                <p class="text-blue-500 font-bold text-xl tracking-widest">+221 77 726 51 91</p>
+                <div class="pt-10 flex gap-6 opacity-50 hover:opacity-100 transition">
+                    <a href="https://github.com/Dieu-Beni" target="_blank" class="hover:text-white transition uppercase text-[10px] font-bold tracking-widest">GitHub</a>
+                    <a href="#" class="hover:text-white transition uppercase text-[10px] font-bold tracking-widest">LinkedIn</a>
+                    <a href="#" class="hover:text-white transition uppercase text-[10px] font-bold tracking-widest">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center text-gray-600 text-[10px] font-bold tracking-widest uppercase">
+        © 2026 Dieu-Beni JINANONN • Conçu pour l'excellence numérique
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: false,
+            mirror: true
+        });
+    </script>
+</body>
+</html>
